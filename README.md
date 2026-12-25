@@ -2,6 +2,8 @@
 
 Turns the arXiv papers cited in a blog post into a contact list and one reviewed email draft per researcher. It never sends email.
 
+![Researcher outreach workflow](cite-to-outreach-workflow.png)
+
 ## Setup
 
 ```bash
